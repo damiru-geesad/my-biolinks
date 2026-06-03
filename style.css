@@ -8,6 +8,7 @@ body {
     margin: 0;
     padding-top: 50px;
     padding-bottom: 50px;
+    min-height: 100vh
 }
 .profile-container{
     text-align: center;
@@ -36,6 +37,7 @@ p{
     background-color: #1a1a1a;
     color: white;
     text-decoration: none;
+   
 
     display: flex;
     align-items: center;
@@ -51,4 +53,12 @@ p{
 }
 .link-item:hover{
     background-color: #2d2d2d;
+}
+.main-footer {
+    text-align: center;      
+    padding: 10px 0;        
+    font-size: 14px;         
+    color: #666666;        
+    width: 100%;
+    margin-top: auto;         
 }
